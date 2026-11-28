@@ -31,7 +31,7 @@ A unified personal dashboard for tasks, finances, habits, projects and goals.
 
 ```bash
 git clone <repository-url>
-cd life-dashboard
+cd Omni-Hub
 npm install
 ```
 
